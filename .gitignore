@@ -1,0 +1,22 @@
+# Mac junk files
+.DS_Store
+
+# Secrets and keys (never upload these)
+.env
+*.pem
+*.key
+.aws/
+credentials
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Terraform (we'll use this later in your roadmap)
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Node
+node_modules/
